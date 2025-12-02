@@ -1,0 +1,30 @@
+UI Libary
+
+TAILWIND 
+npm install -D tailwindcss@3 postcss autoprefixer
+npx tailwindcss init
+
+//tailwind.config.js
+  content: [
+    "./src/**/*.{js,jsx,ts,tsx}",
+  ],
+
+
+
+FORMS
+npm install react-hook-form
+npm install @hookform/resolvers
+npm i yup
+
+
+DATA FETCHING AND SERVER SIDE STATE
+npm install axios
+npm i @tanstack/react-query
+npm i @tanstack/react-query-devtools
+
+
+ROUTING
+npm i react-router
+
+STATE MANAGEMENT
+npm install zustand

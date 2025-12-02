@@ -1,0 +1,9 @@
+1. Install packages
+2. Setup tailwind
+3. React Query for APIs
+4. Build basic UI for the page
+5. Fetch the invoices
+6. Implement pagination and sorting
+7. Create Edit and Delete
+6. View Transactions.
+7... Repeat process for Transactions Page

@@ -1,25 +1,17 @@
-import React from 'react';
-import logo from './logo.svg';
-import './App.css';
+import { Route, Routes } from "react-router";
+import MainLayout from "./layouts/MainLayout";
+import InvoicesPage from "./pages/InvoicesPage";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    // <div className="h-screen ">
+    //   <h1 className="text-black font-bold">Hello Mohammad</h1>
+    // </div>
+    <Routes>
+      <Route path="/" element={<MainLayout />}>
+        <Route path="/invoices" element={<InvoicesPage />} />
+      </Route>
+    </Routes>
   );
 }
 
